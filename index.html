@@ -324,6 +324,94 @@ input:focus,select:focus,textarea:focus{border-color:#435A86;box-shadow:0 0 0 3p
 .empty{background:#F1E7DA}
 .list>div,.hr,.tr{border-color:#E2D5BB}
 ::selection{background:#F0C9B0}
+
+/* === Fit-to-screen Today on desktop: no page scroll === */
+.goalsline{display:none}
+@media (min-width:1100px) and (min-height:540px){
+html:has(#screen-today.active),body:has(#screen-today.active){height:100%;overflow:hidden}
+body:has(#screen-today.active) .app{height:100vh;display:flex;flex-direction:column;padding-top:10px!important;padding-bottom:10px!important;padding-right:20px!important}
+body:has(#screen-today.active) .brandbar{display:none}
+#screen-today.active{display:flex!important;flex-direction:column;flex:1;min-height:0}
+#screen-today .season-hero{flex:none;padding:6px 16px!important;margin-bottom:6px!important;min-height:0!important}
+#screen-today .season-hero .season-eyebrow,#screen-today .season-hero p{display:none!important}
+#screen-today .season-hero h2{font-size:18px}
+#screen-today .character-art{width:84px!important;height:44px!important}
+#screen-today .season-hero .hero-copy{max-width:calc(100% - 100px)!important}
+#screen-today .head{flex:none;margin:0 0 6px;gap:14px}
+#screen-today .head h1{font-size:22px}
+#screen-today .goalsline{display:block;flex:1;min-width:0;font-size:13px;color:#6A4034;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#screen-today .goalsline i{margin-right:6px;color:#C8643C}
+#screen-today .banner{flex:none;padding:8px 14px;margin-bottom:6px}
+#screen-today .grid{flex:1;min-height:0;display:grid!important;gap:10px;grid-template-columns:.95fr 1.05fr 1.15fr;grid-template-rows:auto minmax(0,1.3fr) minmax(0,1fr);align-items:stretch}
+#screen-today .grid>.card{min-height:0;overflow:auto;padding:8px 14px!important;scrollbar-width:thin}
+#screen-today .grid>.card h3{margin-bottom:4px;font-size:15px}
+#screen-today .grid>:nth-child(1){grid-area:1/1/2/3}
+#screen-today .grid>:nth-child(3){grid-area:1/3/2/4}
+#screen-today .grid>:nth-child(2){grid-area:2/1/3/2}
+#screen-today .grid>:nth-child(5){grid-area:2/2/4/3}
+#screen-today .grid>:nth-child(6){grid-area:2/3/4/4;padding-bottom:52px!important}
+#screen-today .grid>:nth-child(7){grid-area:3/1/4/2}
+#screen-today .grid>:nth-child(4){position:fixed!important;right:34px;bottom:22px;width:auto!important;z-index:30;padding:6px 16px!important;overflow:visible!important;border-radius:999px!important;box-shadow:0 6px 20px rgba(58,42,36,.18)!important}
+#screen-today .grid>:nth-child(4)[open]{left:280px;right:40px;top:70px;bottom:40px;border-radius:16px!important;overflow:auto!important;padding:16px!important;box-shadow:0 20px 60px rgba(58,42,36,.28)!important}
+#screen-today .grid>:nth-child(8){display:none}
+#screen-today .priority-caption,#screen-today .priority-progress{display:none}
+#screen-today .priority-card{border-top-width:3px!important}
+#screen-today .priority-card h3{font-size:16px;margin-bottom:4px}
+#screen-today .priority-card .list>div:not(.empty){min-height:36px;padding:4px 10px;gap:6px}
+#screen-today .priority-card .dot{min-width:24px;min-height:24px;width:24px;height:24px;border-radius:8px}
+#screen-today .priority-card .t{font-size:14px;line-height:1.25}
+#screen-today .priority-card .empty{padding:8px}
+#screen-today .priority-card .row,#screen-today .grid>:nth-child(3) .row{margin-top:6px!important}
+#screen-today .grid>:nth-child(3) .list{max-height:50px;overflow:auto;scrollbar-width:thin}
+#screen-today .grid>:nth-child(3) .list>div{padding:1px 0;min-height:0;font-size:14px;line-height:1.3}
+#screen-today .grid>:nth-child(3) .empty{padding:6px 10px}
+#screen-today .btn{min-height:32px;padding:4px 12px}
+#screen-today input{padding:5px 10px}
+#screen-today .mnav{margin-bottom:0}
+#screen-today .mg{gap:2px}
+#screen-today .mg .dw{padding:0;font-size:10px}
+#screen-today .mg .dy{min-height:22px!important;font-size:12px;padding:0}
+#screen-today .mg .dy i,#screen-today .mg .dy svg{display:none}
+#screen-today .legend,#screen-today .month-holidays{display:none}
+#screen-today .grid>:nth-child(5){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:14px;grid-auto-rows:min-content;align-content:start}
+#screen-today .grid>:nth-child(5) h3{grid-column:1/-1}
+#screen-today .hr{min-height:0!important;height:27px;margin:0!important;gap:6px;border-bottom-width:1px}
+#screen-today .hr b{min-width:0;width:38px;font-size:11px}
+#screen-today .hr input{min-width:0;width:100%;height:24px}
+#screen-today .chips{flex-wrap:nowrap;gap:6px}
+#screen-today .glasses{flex-wrap:nowrap;gap:0}
+#screen-today .grid>:nth-child(6) .tr{border-bottom:0!important}
+#screen-today .hr input{padding:3px 8px;font-size:14px}
+#screen-today .grid>:nth-child(6) .tr{display:flex;align-items:center;gap:10px;padding:7px 0;margin:0}
+#screen-today .grid>:nth-child(6) .tr .lab{width:96px;margin:0;flex:none;white-space:nowrap;font-size:11px}
+#screen-today .glasses button{min-height:24px;min-width:20px;font-size:17px;padding:0}
+#screen-today .chip{min-height:26px;padding:2px 10px}
+#screen-today .scale button{min-width:28px;min-height:28px;width:28px;height:28px}
+#screen-today .grid>:nth-child(6) input[type=number]{padding:2px 8px;width:80px!important;height:28px;min-height:0}
+#screen-today .grid>:nth-child(7) .bars{display:none}
+#screen-today .grid>:nth-child(7) .stats{margin-bottom:6px;gap:6px}
+#screen-today .grid>:nth-child(7) .stat{padding:4px}
+#screen-today .grid>:nth-child(7) .stat b{font-size:17px}
+#screen-today .grid>:nth-child(7) .timer{display:flex;align-items:center;justify-content:center;gap:12px;padding-top:6px}
+#screen-today .grid>:nth-child(7) .timer .lab{display:none}
+#screen-today .grid>:nth-child(7) .timer .tt{font-size:28px;margin:0}
+#screen-today .ink-card summary{min-height:0;font-size:15px}
+}
+
+@media (min-width:1100px) and (min-height:800px){
+#screen-today .mg .dy{min-height:34px!important;font-size:13px}
+#screen-today .mg .dw{padding:4px 0}
+#screen-today .hr{height:38px}#screen-today .hr input{height:32px}
+#screen-today .grid>:nth-child(6) .tr{padding:14px 0}
+#screen-today .priority-card .list>div:not(.empty){min-height:52px}
+#screen-today .grid>.card{padding:14px 18px!important}
+#screen-today .grid>.card h3{margin-bottom:8px;font-size:16px}
+#screen-today .grid>:nth-child(7) .stat b{font-size:22px}
+#screen-today .grid>:nth-child(7) .timer .tt{font-size:40px}
+#screen-today .grid>:nth-child(7) .bars{display:flex;height:48px;margin:8px 0}
+#screen-today .glasses button{font-size:22px;min-height:30px}
+#screen-today .scale button{width:34px;height:34px;min-width:34px;min-height:34px}
+}
 </style>
 </head>
 <body>
@@ -505,7 +593,7 @@ function streak(){
 function viewToday(){
   var k=tk(),d=day(k),nw=new Date();
   var done=d.top3.filter(function(t){return t.done;}).length;
-  var h=seasonHero()+'<div class="head"><h1>'+(S.name?'Hi, '+esc(S.name):'Today')+'</h1><span class="date">'+nw.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+'</span></div>';
+  var h=seasonHero()+'<div class="head"><h1>'+(S.name?'Hi, '+esc(S.name):'Today')+'</h1>'+((S.goals&&S.goals.length)?'<span class="goalsline"><i class="ti ti-flag"></i>'+S.goals.map(esc).join(' · ')+'</span>':'')+'<span class="date">'+nw.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+'</span></div>';
   if(nw.getMonth()===11&&nw.getDate()===31){
     h+='<div class="banner glass"><b>Happy New Year\'s Eve! Make your vision board for the new year.</b><button class="btn" data-act="goVision"><i class="ti ti-sparkles"></i>Create</button></div>';
   }
