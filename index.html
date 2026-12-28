@@ -6,6 +6,8 @@
 <title>Calm Planner · One thing at a time</title>
 <meta name="description" content="Your colorful ADHD-friendly planner: seasonal palettes, U.S. and world holidays, small daily priorities, habits and a vision board.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&display=swap">
 <style>
 :root{--cream:#F5EFC6;--red:#4D0E12;--blue:#A5BCD6;--soil:#4A2E27;--java:#231815}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -278,6 +280,50 @@ textarea{min-height:110px}
 .nav button{min-height:40px;font-size:14px}
 .nav-brand{font-size:22px;padding:6px 14px 18px}
 .ink-canvas{max-height:260px}
+
+/* === Warm earthy theme: cobalt, persimmon, parchment, cocoa, olive === */
+:root,[data-season="winter"],[data-season="spring"],[data-season="summer"],[data-season="autumn"]{
+--red:#435A86;--accent:#435A86;--accent2:#C8643C;--accent3:#7F97B8;--blue:#A9B9CC;--cream:#FAF4EA;
+--soil:#6A4034;--java:#3A2A24;--ink:#3A2A24;--wash:#DCE5EE;--wash2:#F0C9B0;--paper:#F1E7DA;--line:#E2D5BB;--shape:#D3DDC0;--card-shadow:none}
+body{background:#F1E7DA;color:#3A2A24;font-family:"DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.head h1,.season-hero h2,.day-dialog h2,.card h3,.priority-card h3,.nav-brand,.mnav b,.year .m h4,.wd h4,.ink-card summary,.ob h2,.timer .tt,.stat b,.section-intro h2{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.3px;color:#3A2A24}
+.head h1,.season-hero h2,.nav-brand{font-style:italic}
+.nav-brand{color:#435A86;font-weight:500}
+.glass,.nav,.card,.wd,.year .m,.note{background:#FAF4EA!important;border:1px solid #E2D5BB!important;box-shadow:none!important}
+.nav button{color:#6A4034}
+.nav button.active{background:#DCE5EE!important;color:#2F4570!important;box-shadow:none!important}
+.season-hero{background:#DCE5EE!important;border:0!important;border-radius:16px!important;padding:12px 20px!important;margin-bottom:14px!important}
+.season-hero h2{color:#2F4570}
+.season-hero p,.season-eyebrow{color:#4A5F7C}
+.brandbar{border-bottom-color:#E2D5BB}
+.brand-name{color:#435A86}
+#appearance label,#appearance select{display:none}
+.priority-card{background:#FAF4EA!important;border:1px solid #E2D5BB!important;border-top:4px solid #C8643C!important}
+.priority-card h3{color:#3A2A24}
+.priority-card .list>div:not(.empty){border:0!important;background:#F0C9B0}
+.priority-card .list>div:not(.empty):nth-child(2){background:#E6D9C4}
+.priority-card .list>div:not(.empty):nth-child(3){background:#D3DDC0}
+.priority-card .empty{background:#F1E7DA}
+.priority-progress::-webkit-progress-value{background:#C8643C}
+.priority-progress::-moz-progress-bar{background:#C8643C}
+.btn{background:#435A86;color:#fff}
+.btn.soft{background:#FAF4EA!important;color:#435A86;border:1px solid #E2D5BB}
+.btn.soft:hover{background:#DCE5EE!important}
+input,textarea,select{background:#fff;border-color:#E2D5BB}
+input:focus,select:focus,textarea:focus{border-color:#435A86;box-shadow:0 0 0 3px #DCE5EE}
+:focus-visible{outline-color:#C8643C}
+.mg .dy.today{outline:2px solid #435A86;background:#435A86;color:#fff}
+.mg .dy.holiday{background:#F0C9B0;color:#8A3A1E}
+.mg .dy.imp{background:#D3DDC0;box-shadow:none}
+.holiday-badge{background:#F0C9B0;color:#8A3A1E}
+.glasses button.on{color:#7F97B8}
+.chip.on,.scale button.on,.dot.on{background:#435A86;border-color:#435A86;color:#fff}
+.stat{background:#F1E7DA}
+.bars div u{background:#A9B9CC}.bars div.td u{background:#435A86}
+.timer .tt{color:#6B3F63;font-style:italic}
+.empty{background:#F1E7DA}
+.list>div,.hr,.tr{border-color:#E2D5BB}
+::selection{background:#F0C9B0}
 </style>
 </head>
 <body>
