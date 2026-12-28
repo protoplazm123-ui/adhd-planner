@@ -137,3 +137,31 @@
       del.className = 'del';
       del.textContent = '×';
       del.setAttribute('aria-label', 'Delete');
+      del.onclick = function () {
+        state.top3 = state.top3.filter(function (x) { return x !== t; });
+        save(); renderTop3();
+      };
+
+      row.appendChild(dot); row.appendChild(txt); row.appendChild(del);
+      box.appendChild(row);
+    });
+  }
+
+  function addTop() {
+    var input = document.getElementById('topInput');
+    var msg = document.getElementById('topMsg');
+    var text = input.value.trim();
+    if (!text) { msg.textContent = 'Write a task first.'; return; }
+    if (state.top3.length >= 3) { msg.textContent = 'Only 3 main tasks. Finish or remove one.'; return; }
+    state.top3.push({ id: Date.now(), text: text, done: false });
+    input.value = '';
+    save(); renderTop3();
+  }
+
+  document.getElementById('topAdd').onclick = addTop;
+  document.getElementById('topInput').onkeydown = function (e) { if (e.key === 'Enter') addTop(); };
+  document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+  renderTop3();
+</script>
+</body>
+</html>
