@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>My Planner</title>
+<title>Calm Planner 2027 · A colorful little space</title>
+<meta name="description" content="Your colorful ADHD-friendly planner: seasonal palettes, U.S. and world holidays, small daily priorities, habits and a vision board.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <style>
 :root{--cream:#F5EFC6;--red:#4D0E12;--blue:#A5BCD6;--soil:#4A2E27;--java:#231815}
@@ -162,21 +163,55 @@ textarea{width:100%;resize:vertical;min-height:80px}
   .year{grid-template-columns:repeat(4,1fr)}
   .week{grid-template-columns:repeat(4,1fr)}
 }
+/* Seasonal color studio. Screen RGB interpretations inspired by WGSN x Coloro S/S 27. */
+:root,[data-season="winter"]{--red:#303BB0;--blue:#B8C2FF;--cream:#FFFFFF;--soil:#515577;--java:#202642;--accent:#303BB0;--accent2:#DB2678;--accent3:#55D1CE;--wash:#E9EDFF;--wash2:#FBE7F3;--paper:#F8FAFF;--ink:#202642;--line:#D6DDF3;--shape:#B4C5FF;--card-shadow:0 5px 0 #DDE3FA,0 14px 36px #20264208}
+[data-season="spring"]{--red:#265F43;--blue:#B8E790;--soil:#48604F;--java:#213C2E;--accent:#265F43;--accent2:#CA2869;--accent3:#D6ED71;--wash:#EDF6D9;--wash2:#FCE0EB;--paper:#FBFDF5;--ink:#213C2E;--line:#D8E5C8;--shape:#CEECB0;--card-shadow:0 5px 0 #DEEACF,0 14px 36px #213C2E08}
+[data-season="summer"]{--red:#2341B0;--blue:#FFD261;--soil:#505477;--java:#252A52;--accent:#2341B0;--accent2:#C84C14;--accent3:#FFC64B;--wash:#FFF3CF;--wash2:#FFE4CC;--paper:#FFFCF3;--ink:#252A52;--line:#E9DBB7;--shape:#FFD678;--card-shadow:0 5px 0 #F2E3BC,0 14px 36px #252A5208}
+[data-season="autumn"]{--red:#7D2C47;--blue:#E7B87B;--soil:#705042;--java:#412B32;--accent:#7D2C47;--accent2:#A1491B;--accent3:#CDB8EA;--wash:#F5E4D2;--wash2:#EBE0F8;--paper:#FFF9F3;--ink:#412B32;--line:#E7CFBE;--shape:#E5B585;--card-shadow:0 5px 0 #EED7C5,0 14px 36px #412B3208}
+body{background:var(--paper);font-size:16px;color:var(--ink);line-height:1.45}
+.blob{display:none}.scene{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.scene-shape{position:absolute;color:var(--shape);opacity:.52}.scene-shape.one{width:260px;height:260px;right:-95px;top:21%;transform:rotate(14deg)}.scene-shape.two{width:210px;height:210px;bottom:5%;left:-65px;transform:rotate(-16deg)}.scene-shape.three{width:140px;height:140px;right:14%;bottom:-50px;color:var(--accent3)}
+.app{max-width:1520px;padding-top:28px}.glass{background:#FFFFFFEC;border:1px solid var(--line);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:var(--card-shadow)}
+.card{padding:21px;border-radius:23px}.card h3{font-size:17px;letter-spacing:-.2px;margin-bottom:15px}.card h3>i{display:inline-grid;place-items:center;width:32px;height:32px;background:var(--wash);border-radius:11px;color:var(--accent)}.card h3 .sub{font-size:12px;opacity:1}
+.head{margin-bottom:20px}.head h1{font-family:Georgia,serif;font-size:36px;font-weight:500;letter-spacing:-1px;color:var(--ink)}.head .date{font-size:14px;color:var(--soil)}
+.brandbar{display:flex;justify-content:space-between;gap:18px;align-items:center;margin-bottom:22px;flex-wrap:wrap}.brand-name{font-size:14px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:750;display:flex;align-items:center;gap:10px}.brand-name svg{width:25px;height:25px}.appearance{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.appearance label{font-size:13px;color:var(--soil)}.appearance select{font-size:14px;padding:9px 34px 9px 12px;background-color:#fff}.quiet-toggle{font-size:13px!important;padding:9px 12px!important}.quiet-toggle[aria-pressed="true"]{background:var(--wash)!important;border-color:var(--accent)!important}
+.season-hero{position:relative;overflow:hidden;background:var(--wash);border:1px solid var(--line);border-radius:28px;padding:28px 30px;margin-bottom:24px;min-height:172px;display:flex;align-items:center;justify-content:space-between;gap:20px}.hero-copy{position:relative;z-index:1;max-width:70%}.season-eyebrow{display:block;color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.15em;text-transform:uppercase;margin-bottom:8px}.season-hero h2{font-family:Georgia,serif;font-size:clamp(26px,3.2vw,42px);font-weight:500;letter-spacing:-1.1px;line-height:1.12;margin:0 0 9px;color:var(--ink)}.season-hero p{font-size:14px;color:var(--soil);max-width:510px}.hero-art{position:absolute;right:15px;top:5px;width:240px;height:180px}.hero-art svg{position:absolute}.art-flower{width:105px;height:105px;right:94px;top:38px;color:var(--accent2);transform:rotate(-12deg)}.art-ring{width:98px;height:98px;right:5px;top:15px;color:var(--accent3)}.art-spark{width:60px;height:60px;right:35px;bottom:4px;color:var(--accent)}.art-dots{width:48px;height:48px;right:170px;top:1px;color:var(--accent)}
+.palette-strip{display:flex;gap:4px;margin-top:15px}.palette-strip i{width:25px;height:8px;border-radius:8px;background:var(--accent)}.palette-strip i:nth-child(2){background:var(--accent2)}.palette-strip i:nth-child(3){background:var(--accent3)}.palette-strip i:nth-child(4){background:var(--shape)}
+.nav{background:#fff;border:1px solid var(--line);box-shadow:0 5px 25px #22223b0d}.nav button{color:var(--soil);min-height:44px}.nav button.active{background:var(--accent);color:white;box-shadow:none}.nav-brand{display:none}.nav-footer{display:none}.nav button:hover:not(.active){background:var(--wash)}
+.btn{background:var(--accent);color:#fff;border:1px solid transparent;min-height:42px}.btn.soft{background:var(--wash);color:var(--accent);border:1px solid var(--line)}.btn:hover{filter:brightness(.94)}.btn.sm{font-size:14px;min-height:38px}.x{min-width:32px;min-height:32px;opacity:1;color:var(--soil)}
+input,select,textarea{background:#fff;border:1px solid var(--line);font-size:16px}input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px var(--wash);border-color:var(--accent)}:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23525A6A' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:36px}
+.empty{font-size:14px;opacity:1;line-height:1.6}.list>div{border-bottom-color:var(--line)}.stat{background:var(--wash);padding:13px 6px}.stat span{font-size:12px}.timer{border-color:var(--line)}.timer .tt{font-size:48px;font-weight:650}.hr b{font-size:13px}.note{background:#fff;border:1px solid var(--line);padding:18px}.note small{opacity:1}.tr .lab{font-size:13px}.glasses button{color:var(--line)}.glasses button.on{color:var(--accent)}.chip,.scale button{border-color:var(--line);background:var(--paper)}.chip.on,.scale button.on,.dot.on{color:#fff;background:var(--accent)}.bars div u{background:var(--accent3)}
+.mnav b{font-size:17px}.mg{gap:4px}.mg .dw{font-size:12px;opacity:1;padding:7px 0}.mg .dy{border:0;background:transparent;color:var(--ink);font:inherit;font-size:14px;min-height:43px;cursor:pointer;padding:4px 2px;transition:background .12s}.mg .dy:hover{background:var(--wash)}.mg .dy.has{background:var(--wash)}.mg .dy.imp{background:var(--wash2);box-shadow:inset 0 0 0 1.5px var(--accent2)}.mg .dy.holiday{background:var(--wash);color:var(--accent);font-weight:750}.mg .dy.today{background:var(--accent);color:white;outline:0}.mg .dy.today i,.mg .dy.today .holiday-mark{color:white}.mg.c .dy{font-size:13px;min-height:34px;gap:1px}.mg.c .dy.has::after{display:none}.holiday-mark{font-size:10px;line-height:1;display:block;color:var(--accent2)}.mg .dy .holiday-mark{position:absolute;bottom:3px;right:4px}.mg .dy i{font-size:12px}
+.month-holidays{margin-top:14px;border-top:1px solid var(--line);padding-top:11px}.month-holidays summary{cursor:pointer;font-size:13px;color:var(--accent);font-weight:650}.holiday-preview{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:13px;text-align:left;width:100%;cursor:pointer}.holiday-preview:last-child{border:0}.holiday-preview time{font-weight:750;color:var(--accent);min-width:22px}.holiday-preview small{display:block;color:var(--soil);font-size:11px;font-weight:400;margin-top:2px}.holiday-preview span{flex:1}.month-holidays .holiday-preview:hover{color:var(--accent)}
+.holiday-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 18px}.holiday-filter{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:white;padding:8px 12px;border-radius:14px;font-size:13px;font-weight:600}.holiday-filter input{accent-color:var(--accent);width:16px;height:16px}.calendar-key{font-size:13px;color:var(--soil);margin-left:auto}.year .m{padding:16px;border-radius:22px;border-top:5px solid var(--accent)}.year .m h4{font-size:16px;display:flex;justify-content:space-between;align-items:center}.month-season-icon{width:27px;height:27px;color:var(--accent2)}.year .m .month-holidays{font-size:12px}.year .m .month-holidays summary{font-size:12px}.year .m .holiday-preview{font-size:12px}.year .m .mg .dy{min-height:33px;font-size:12px}
+.wd{padding:16px}.wd h4{font-size:14px}.it{font-size:14px;align-items:flex-start;line-height:1.45}.it.holiday-item{background:var(--wash);padding:8px;border-radius:10px;margin:5px 0}.holiday-badge{display:inline-block;padding:2px 7px;border-radius:6px;background:var(--wash);font-size:11px;font-weight:700;color:var(--accent);margin:5px 4px 0 0}.holiday-notice{font-size:12px;color:var(--soil);line-height:1.6;margin-top:15px}.holiday-directory{margin-top:22px}.holiday-directory>summary{font-size:16px;font-weight:650;color:var(--accent);cursor:pointer}.holiday-directory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 24px;margin-top:14px}
+.day-dialog{border:1px solid var(--line);border-radius:26px;padding:24px;max-width:min(520px,calc(100vw - 24px));width:520px;max-height:85vh;color:var(--ink);background:white;margin:auto;box-shadow:0 25px 100px #151A3C33}.day-dialog::backdrop{background:#18203D66;backdrop-filter:blur(4px)}.day-dialog h2{font-family:Georgia,serif;font-size:28px;font-weight:500;line-height:1.2}.day-dialog .dialog-top{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;margin-bottom:18px}.day-dialog article{padding:15px 0;border-top:1px solid var(--line)}.day-dialog article h3{font-size:16px}.day-dialog article p{font-size:14px;line-height:1.6;color:var(--soil);margin-top:7px}.day-dialog a{font-size:13px;color:var(--accent);display:inline-block;margin-top:6px}.dialog-actions{margin-top:18px}.ob{background:#fff;box-shadow:0 24px 80px #20264220;border:1px solid var(--line)}.ob p{font-size:16px}.toast{border-radius:16px;color:white}.banner{background:var(--wash)}.hdays div{font-size:12px}
+body.quiet .scene,body.quiet .hero-art{display:none}body.quiet .season-hero{min-height:120px;background:#fff}body.quiet .hero-copy{max-width:100%}body.quiet .glass{box-shadow:none}body.quiet .palette-strip{display:none}
+@media(min-width:1100px){.nav-brand{display:flex;align-items:center;gap:9px;padding:13px 12px 30px;font-family:Georgia,serif;color:var(--accent);font-size:28px}.nav-brand svg{width:29px;height:29px}.nav-footer{display:block;margin-top:auto;padding:20px 13px 8px;font-size:12px;color:var(--soil);line-height:1.8}.nav-footer b{display:block;color:var(--accent);font-size:13px}.nav{padding:16px 12px}.nav button{border-radius:15px}.week{grid-template-columns:repeat(4,minmax(0,1fr))}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1099px) and (min-width:700px){.hero-art{opacity:.7;right:-45px}.hero-copy{max-width:78%}.year{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:699px){.app{padding:20px 14px 108px}.brandbar{gap:12px;margin-bottom:18px}.brand-name{font-size:12px}.appearance{width:100%;justify-content:space-between}.appearance label{display:none}.appearance select{flex:1}.season-hero{padding:22px 20px;min-height:166px}.hero-art{right:-66px;top:16px;opacity:.7;transform:scale(.73)}.hero-copy{max-width:77%}.season-hero h2{font-size:29px}.season-hero p{font-size:13px;max-width:210px}.season-eyebrow{font-size:10px}.head h1{font-size:32px}.head .date{font-size:13px}.card{padding:18px}.year{grid-template-columns:1fr}.year .m{padding:20px}.year .m .mg .dy{min-height:40px;font-size:14px}.year .m .month-holidays summary,.year .m .holiday-preview{font-size:13px}.nav{width:calc(100% - 24px);max-width:440px;justify-content:space-around;border-radius:22px;bottom:max(12px,env(safe-area-inset-bottom))}.nav button{padding:8px 9px;border-radius:16px;gap:3px;min-width:44px}.nav button span{display:block;font-size:10px}.nav button i{font-size:21px}.calendar-key{margin-left:0;width:100%}.grid .span2{grid-column:1/-1!important}.row{flex-wrap:wrap}.row>input{min-width:100px}.hr input{min-width:0}.holiday-filter{font-size:12px;padding:8px 10px}.hdays{gap:5px}.hdays .dot{width:29px;height:29px}.week{grid-template-columns:1fr}.vtools{gap:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
 </style>
 </head>
 <body>
-<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
+<symbol id="shape-flower" viewBox="0 0 100 100"><path fill="currentColor" d="M50 17C23-10 4 18 25 37C-9 39-3 72 28 68C15 98 47 110 54 80C75 107 101 86 81 65C115 58 101 24 73 35C83 5 52-7 50 17Z"/><circle cx="52" cy="50" r="12" fill="var(--wash)"/></symbol>
+<symbol id="shape-ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="34" fill="none" stroke="currentColor" stroke-width="24"/></symbol>
+<symbol id="shape-spark" viewBox="0 0 100 100"><path fill="currentColor" d="M50 0Q53 44 100 50Q53 56 50 100Q46 56 0 50Q46 44 50 0Z"/></symbol>
+<symbol id="shape-dots" viewBox="0 0 100 100"><g fill="currentColor"><circle cx="18" cy="18" r="6"/><circle cx="50" cy="18" r="6"/><circle cx="82" cy="18" r="6"/><circle cx="18" cy="50" r="6"/><circle cx="50" cy="50" r="6"/><circle cx="82" cy="50" r="6"/><circle cx="18" cy="82" r="6"/><circle cx="50" cy="82" r="6"/><circle cx="82" cy="82" r="6"/></g></symbol>
+<symbol id="shape-arch" viewBox="0 0 100 100"><path d="M10 100V48a40 40 0 0 1 80 0v52H70V48a20 20 0 0 0-40 0v52Z" fill="currentColor"/></symbol>
+</defs></svg><div class="scene" aria-hidden="true"><svg viewBox="0 0 100 100" class="scene-shape one"><use href="#shape-flower"/></svg><svg viewBox="0 0 100 100" class="scene-shape two"><use href="#shape-arch"/></svg><svg viewBox="0 0 100 100" class="scene-shape three"><use href="#shape-ring"/></svg></div>
 
-<nav class="nav glass" id="nav">
+<nav class="nav glass" id="nav" aria-label="Main navigation"><div class="nav-brand"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#shape-flower"/></svg>calm.</div>
   <button data-screen="today" class="active"><i class="ti ti-sun"></i><span>Today</span></button>
   <button data-screen="week"><i class="ti ti-calendar-week"></i><span>Week</span></button>
   <button data-screen="year"><i class="ti ti-calendar"></i><span>Year</span></button>
   <button data-screen="habits"><i class="ti ti-checklist"></i><span>Habits</span></button>
   <button data-screen="notes"><i class="ti ti-notes"></i><span>Notes</span></button>
   <button data-screen="vision"><i class="ti ti-sparkles"></i><span>Vision board</span></button>
-</nav>
+<div class="nav-footer"><b>A little progress, every day.</b>Your space to plan, pause & bloom.<br>2027 edition</div></nav>
 
-<main class="app">
+<main class="app"><div class="brandbar"><div class="brand-name"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#shape-spark"/></svg>My planner / 2027</div><div id="appearance" class="appearance"></div></div>
   <section class="screen active" id="screen-today"></section>
   <section class="screen" id="screen-week"></section>
   <section class="screen" id="screen-year"></section>
@@ -186,8 +221,53 @@ textarea{width:100%;resize:vertical;min-height:80px}
 </main>
 
 <div class="ov" id="onb"></div>
-<div class="toast" id="toast"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="dayDialog" class="day-dialog" aria-labelledby="dayDialogTitle"></dialog>
 
+<script>
+/* Curated observances + rule-based U.S. federal calendar. Sources in Holiday details. */
+window.PlannerCalendar=(function(){
+'use strict';
+var cache={};
+var OPM='https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/';
+var UN='https://www.un.org/en/observances/list-days-weeks';
+var CULTURE='https://www.timeanddate.com/holidays/us/';
+function pad(n){return String(n).padStart(2,'0');}
+function key(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+function date(y,m,d){return new Date(y,m-1,d,12);}
+function plus(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12);}
+function nth(y,m,dow,n){var first=date(y,m,1);return date(y,m,1+(dow-first.getDay()+7)%7+(n-1)*7);}
+function last(y,m,dow){var d=date(y,m+1,0);return plus(d,-((d.getDay()-dow+7)%7));}
+function easter(y){var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),n=h+l-7*m+114;return date(y,Math.floor(n/31),n%31+1);}
+function forYear(year){
+ var y=Number(year);if(cache[y])return cache[y];var out=[];
+ function add(d,id,title,groups,note,source,observed){if(d.getFullYear()!==y)return;out.push({date:key(d),id:id+'-'+key(d),title:title,groups:groups,note:note||'',source:source||CULTURE,observed:!!observed,icon:groups.indexOf('us')>-1?'ti-flag':'ti-sparkles'});}
+ function federal(d,id,title,world){var groups=world?['us','world']:['us'];add(d,id,title,groups,'U.S. federal holiday'+(world?' and widely celebrated internationally.':'.'),OPM);if(d.getDay()===6||d.getDay()===0){var ob=plus(d,d.getDay()===6?-1:1);add(ob,id+'-observed',title+' (observed'+(d.getFullYear()!==y?' for '+d.getFullYear():'')+')',['us'],'U.S. federal observance for '+key(d)+'. Private employers and local calendars may differ.',OPM,true);}}
+ // Include adjacent years so the Jan 1 observance can land on Dec 31.
+ [y-1,y,y+1].forEach(function(yy){federal(date(yy,1,1),'new-year',"New Year's Day",true);federal(date(yy,6,19),'juneteenth','Juneteenth',false);federal(date(yy,7,4),'independence','Independence Day',false);federal(date(yy,11,11),'veterans','Veterans Day',false);federal(date(yy,12,25),'christmas','Christmas Day',true);});
+ [[nth(y,1,1,3),'mlk','Martin Luther King Jr. Day'],[nth(y,2,1,3),'washington',"Washington's Birthday / Presidents' Day"],[last(y,5,1),'memorial','Memorial Day'],[nth(y,9,1,1),'labor','Labor Day'],[nth(y,10,1,2),'columbus','Columbus Day'],[nth(y,11,4,4),'thanksgiving','Thanksgiving']].forEach(function(x){add(x[0],x[1],x[2],['us'],x[1]==='columbus'?"U.S. federal holiday. Indigenous Peoples' Day is also observed in many states and communities on this date.":'U.S. federal holiday.',OPM);});
+ [[2,14,'valentine',"Valentine's Day",CULTURE],[3,8,'women',"International Women's Day",UN],[4,22,'earth','Earth Day',UN],[4,23,'book','World Book & Copyright Day',UN],[5,1,'workers',"International Workers' Day",CULTURE],[6,5,'environment','World Environment Day',UN],[9,21,'peace','International Day of Peace',UN],[10,5,'teachers',"World Teachers' Day",UN],[10,10,'mental-health','World Mental Health Day',UN],[10,31,'halloween','Halloween',CULTURE],[12,10,'human-rights','Human Rights Day',UN],[12,24,'christmas-eve','Christmas Eve',CULTURE],[12,31,'new-year-eve',"New Year's Eve",CULTURE]].forEach(function(x){add(date(y,x[0],x[1]),x[2],x[3],['world'],'International or cultural observance; not a universal public holiday.',x[4]);});
+ var e=easter(y);add(plus(e,-2),'good-friday','Good Friday',['world'],'Western Christian calendar; local observance varies.');add(e,'easter','Easter Sunday',['world'],'Western Christian calendar.');
+ add(nth(y,5,0,2),'mothers',"Mother's Day (U.S.)",['us'],'U.S. cultural observance; dates differ by country.');add(nth(y,6,0,3),'fathers',"Father's Day (U.S.)",['us'],'U.S. cultural observance; dates differ by country.');
+ var thanks=nth(y,11,4,4);add(plus(thanks,1),'black-friday','Black Friday',['us'],'Shopping observance, not a federal holiday.');add(plus(thanks,4),'cyber-monday','Cyber Monday',['us'],'Shopping observance, not a federal holiday.');
+ if(y===2027){
+  add(date(y,2,6),'lunar-new-year','Lunar New Year',['world'],'First day; celebration dates and duration differ by country.','https://www.hko.gov.hk/en/gts/astron2027/files/HKO_almanac_2027.pdf');
+  add(date(y,3,10),'eid-fitr','Eid al-Fitr (tentative)',['world'],'Expected date; local moon sighting may change it. Begins at sunset the previous evening.','https://www.timeanddate.com/holidays/us/eid-al-fitr');
+  add(date(y,5,17),'eid-adha','Eid al-Adha (tentative)',['world'],'Expected date; local moon sighting and country may change it.','https://nhai.gov.in/assets/pdf/DOPT_List_of_Holidays_2027.pdf');
+  add(date(y,10,29),'diwali','Diwali / Deepavali',['world'],'Main celebration date in India; traditions and regional calendars may vary.','https://nhai.gov.in/assets/pdf/DOPT_List_of_Holidays_2027.pdf');
+  add(date(y,12,24),'hanukkah','Hanukkah begins at sunset',['world'],'First candle at sunset; the first full day is December 25.','https://www.timeanddate.com/holidays/us/chanukah');
+ }
+ out.sort(function(a,b){return a.date.localeCompare(b.date)||a.title.localeCompare(b.title);});cache[y]=out;return out;
+}
+function visible(h,p){p=p||{us:true,world:true,observed:true};return (!h.observed||p.observed!==false)&&h.groups.some(function(g){return p[g]!==false;});}
+function forDate(ds,p){return forYear(Number(ds.slice(0,4))).filter(function(h){return h.date===ds&&visible(h,p);});}
+function seasonForMonth(m){return m<2||m===11?'winter':m<5?'spring':m<8?'summer':'autumn';}
+function escapeICS(s){return String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');}
+function icsLines(y,p,stamp){var lines=[];forYear(y).filter(function(h){return visible(h,p);}).forEach(function(h){var d=h.date.split('-').map(Number),end=key(plus(date(d[0],d[1],d[2]),1)).replace(/-/g,'');lines.push('BEGIN:VEVENT','UID:holiday-'+h.id+'@calm-planner','DTSTAMP:'+stamp,'DTSTART;VALUE=DATE:'+h.date.replace(/-/g,''),'DTEND;VALUE=DATE:'+end,'SUMMARY:'+escapeICS(h.title),'DESCRIPTION:'+escapeICS(h.note),'URL:'+h.source,'TRANSP:TRANSPARENT','END:VEVENT');});return lines;}
+return {forYear:forYear,forDate:forDate,visible:visible,seasonForMonth:seasonForMonth,icsLines:icsLines};
+})();
+
+</script>
 <script>
 (function(){
 'use strict';
@@ -200,6 +280,8 @@ var ICONS={barbell:'ti-barbell',run:'ti-run',yoga:'ti-yoga',book:'ti-book',pill:
 var SIZES={phone:{w:1080,h:1920,label:'Phone'},tablet:{w:2048,h:1536,label:'Tablet'},desktop:{w:1920,h:1080,label:'Desktop'}};
 var BGS=[['#A5BCD6','#d5dcdf','#F5EFC6',false],['#F5EFC6','#ecd3c9','#d9a3a0',false],['#4D0E12','#4A2E27','#231815',true],['#f2d4d0','#F5EFC6','#A5BCD6',false]];
 
+BGS.push(['#303BB0','#6975E7','#55D1CE',true],['#B8E790','#F7B4CF','#D6ED71',false],['#FFC64B','#FF9653','#FFDFB4',false],['#7D2C47','#C46D46','#CDB8EA',true]);
+
 function $(s){return document.querySelector(s);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function pad(n){return String(n).padStart(2,'0');}
@@ -210,7 +292,7 @@ function tk(){return ymd(new Date());}
 function dowIdx(d){return (d.getDay()+6)%7;}
 function addDays(d,n){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);return x;}
 
-function def(){return {name:'',onboarded:false,important:[],goals:[],days:{},recur:[],events:[],habits:[],notes:[],vision:{size:'phone',bg:0,items:[]}};}
+function def(){return {appearance:{season:'auto',quiet:false},holidayPrefs:{us:true,world:true,observed:true},name:'',onboarded:false,important:[],goals:[],days:{},recur:[],events:[],habits:[],notes:[],vision:{size:'phone',bg:0,items:[]}};}
 function load(){
   var d=def();
   try{
@@ -238,28 +320,45 @@ var cur='today',calM=null,weekOff=0,yearV=2027,obStep=1,visSel=null,visColor='au
 var timer={left:1500,run:false,iv:null};
 var now0=new Date();calM={y:now0.getFullYear(),m:now0.getMonth()};
 
+var CAL=window.PlannerCalendar,eventDate='',selectedDay='',returnFocus=null;
+var SEASONS={winter:{name:'Winter',palette:'Luminous blue · icy aqua · pop pink',title:'A fresh start, at your pace.',copy:'A little focus. A little breathing room. Make space for what matters.'},spring:{name:'Spring',palette:'Meadow green · pop pink · fresh lime',title:'Small steps. New possibilities.',copy:'Let your ideas bloom. You only need to choose your next small step.'},summer:{name:'Summer',palette:'Energy orange · golden yellow · cobalt',title:'Make room for brighter days.',copy:'A little structure for your plans. Plenty of space for the good stuff.'},autumn:{name:'Autumn',palette:'Warm clay · berry · soft violet',title:'Find your rhythm again.',copy:'Gather your ideas, keep the essentials, and give yourself room to grow.'}};
+function prefs(){if(!S.holidayPrefs||typeof S.holidayPrefs!=='object')S.holidayPrefs={us:true,world:true,observed:true};return S.holidayPrefs;}
+function appearance(){if(!S.appearance||typeof S.appearance!=='object')S.appearance={season:'auto',quiet:false};return S.appearance;}
+function activeSeason(){var a=appearance();if(SEASONS[a.season])return a.season;var m=cur==='today'?calM.m:cur==='week'?mondayOf(weekOff).getMonth():new Date().getMonth();return CAL.seasonForMonth(m);}
+function iconShape(id,cls){return '<svg class="'+(cls||'')+'" aria-hidden="true" viewBox="0 0 100 100"><use href="#shape-'+id+'"></use></svg>';}
+function seasonHero(){var s=SEASONS[activeSeason()];return '<section class="season-hero" aria-label="Seasonal inspiration"><div class="hero-copy"><span class="season-eyebrow">'+s.name+' / '+s.palette+'</span><h2>'+s.title+'</h2><p>'+s.copy+'</p><div class="palette-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div><div class="hero-art" aria-hidden="true">'+iconShape('flower','art-flower')+iconShape('ring','art-ring')+iconShape('spark','art-spark')+iconShape('dots','art-dots')+'</div></section>';}
+function applyAppearance(){var a=appearance();document.body.dataset.season=activeSeason();document.body.classList.toggle('quiet',!!a.quiet);var el=$('#appearance');el.innerHTML='<label for="seasonSelect">Color mood</label><select id="seasonSelect" aria-label="Seasonal palette">'+['auto','spring','summer','autumn','winter'].map(function(k){return '<option value="'+k+'"'+(a.season===k?' selected':'')+'>'+(k==='auto'?'Auto · '+SEASONS[activeSeason()].name:SEASONS[k].name)+'</option>';}).join('')+'</select><button class="btn soft quiet-toggle" data-act="quietToggle" aria-pressed="'+!!a.quiet+'">'+(a.quiet?'Quiet mode on':'Quiet mode')+'</button>';}
+function holidayControls(){var p=prefs();return '<div class="holiday-controls" role="group" aria-label="Holiday calendars">'+[['us','U.S. holidays'],['world','World observances'],['observed','Observed dates']].map(function(x){return '<label class="holiday-filter"><input type="checkbox" data-holiday-pref="'+x[0]+'"'+(p[x[0]]!==false?' checked':'')+'>'+x[1]+'</label>';}).join('')+'<span class="calendar-key">✦ Holiday · Tap any date for details</span></div>';}
+function holidayTag(h){return h.observed?'U.S. observed date':h.groups.length===2?'U.S. + world':h.groups[0]==='us'?'United States':'World observance';}
+function holidayRows(items){return items.map(function(h){return '<button class="holiday-preview" data-act="calDay" data-date="'+h.date+'"><time datetime="'+h.date+'">'+Number(h.date.slice(8))+'</time><span>'+esc(h.title)+'<small>'+holidayTag(h)+'</small></span><span aria-hidden="true" style="flex:0;color:var(--accent2)">✦</span></button>';}).join('');}
+function monthHolidays(y,m){var a=CAL.forYear(y).filter(function(h){return Number(h.date.slice(5,7))===m+1&&CAL.visible(h,prefs());});return a.length?'<details class="month-holidays"><summary>'+a.length+' holidays & observances</summary>'+holidayRows(a)+'</details>':'';}
+function holidayDirectory(y){var a=CAL.forYear(y).filter(function(h){return CAL.visible(h,prefs());});return '<details class="card glass holiday-directory"><summary>'+y+' holiday guide · '+a.length+' dates</summary><p class="holiday-notice">Federal holidays, cultural celebrations and international observances are labelled separately. Observed dates apply to the U.S. federal calendar. Lunar and religious dates may vary by location; the curated lunar dates are provided for 2027.</p><div class="holiday-directory-grid">'+a.map(function(h){return '<div>'+holidayRows([h]).replace('<time datetime="'+h.date+'">'+Number(h.date.slice(8))+'</time>','<time datetime="'+h.date+'">'+Number(h.date.slice(8))+' '+MONTHS[Number(h.date.slice(5,7))-1].slice(0,3)+'</time>')+'</div>';}).join('')+'</div></details>';}
+function monthGrid(y,m,compact){
+ var lead=dowIdx(new Date(y,m,1)),n=new Date(y,m+1,0).getDate(),h='<div class="mg'+(compact?' c':'')+'" aria-label="'+MONTHS[m]+' '+y+'">';
+ DOW.forEach(function(x){h+='<span class="dw" aria-label="'+x+'">'+x[0]+'</span>';});for(var i=0;i<lead;i++)h+='<span aria-hidden="true"></span>';
+ for(var d=1;d<=n;d++){
+  var ds=y+'-'+pad(m+1)+'-'+pad(d),its=itemsFor(ds),imp=its.find(function(x){return x.kind==='i';}),hol=its.find(function(x){return x.kind==='h';}),other=its.find(function(x){return x.kind==='e'||x.kind==='r';});
+  var cls='dy'+(ds===tk()?' today':'')+(imp?' imp':'')+(hol?' holiday':'')+(other?' has':'');
+  var label=parse(ds).toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'})+(its.length?': '+its.map(function(x){return x.title;}).join('; '):'');
+  h+='<button type="button" class="'+cls+'" data-act="calDay" data-date="'+ds+'" aria-label="'+esc(label)+'" title="'+esc(label)+'"'+(ds===tk()?' aria-current="date"':'')+'><span>'+d+'</span>'+(hol?'<span class="holiday-mark" aria-hidden="true">✦</span>':'')+(!compact&&(imp||other)?'<i aria-hidden="true" class="ti '+(imp?imp.icon:other.icon)+'"></i>':'')+'</button>';
+ }return h+'</div>';
+}
+function openDay(ds){
+ selectedDay=ds;returnFocus=document.activeElement;var items=itemsFor(ds),dialog=$('#dayDialog');
+ dialog.innerHTML='<div class="dialog-top"><div><span class="season-eyebrow">Your calendar</span><h2 id="dayDialogTitle">'+parse(ds).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})+'</h2></div><button class="x" data-act="closeDay" aria-label="Close date details"><i class="ti ti-x"></i></button></div>'+(items.length?items.map(function(x){return '<article><h3>'+esc(x.title)+'</h3><span class="holiday-badge">'+(x.kind==='h'?holidayTag(x):x.kind==='r'?'Weekly routine':x.kind==='i'?'Your important day':'Your event')+'</span>'+(x.time?'<span class="holiday-badge">'+esc(x.time)+'</span>':'')+(x.note?'<p>'+esc(x.note)+'</p>':'')+(x.source?'<a href="'+esc(x.source)+'" target="_blank" rel="noopener noreferrer">Date source</a>':'')+'</article>';}).join(''):'<p class="empty">A little room for something good. No events on this date yet.</p>')+'<div class="dialog-actions"><button class="btn" data-act="planDate">Add an event on this date</button></div>';
+ if(!dialog.open)dialog.showModal();
+}
+function closeDay(){var d=$('#dayDialog');d.close();if(returnFocus&&returnFocus.isConnected)returnFocus.focus();}
+
 /* ---------- items for a date ---------- */
 function itemsFor(ds){
-  var d=parse(ds),di=dowIdx(d),out=[];
+  var d=parse(ds),di=dowIdx(d),out=CAL.forDate(ds,prefs()).map(function(h){return Object.assign({kind:'h',time:''},h);});
   S.recur.forEach(function(r){if(r.days.indexOf(di)>-1)out.push({kind:'r',icon:ICONS[r.icon]||'ti-star',title:r.title,time:r.time||''});});
   S.events.forEach(function(e){if(e.date===ds)out.push({kind:'e',id:e.id,icon:ICONS[e.icon]||'ti-star',title:e.title,time:e.time||''});});
   S.important.forEach(function(i){if(i.md===ds.slice(5))out.push({kind:'i',icon:FRAMES[i.frame]||'ti-star',frame:i.frame,title:i.title,time:''});});
   out.sort(function(a,b){return (a.time||'99').localeCompare(b.time||'99');});
   return out;
 }
-function monthGrid(y,m,compact){
-  var lead=dowIdx(new Date(y,m,1)),n=new Date(y,m+1,0).getDate(),h='<div class="mg'+(compact?' c':'')+'">';
-  DOW.forEach(function(x){h+='<i class="dw">'+x[0]+'</i>';});
-  for(var i=0;i<lead;i++)h+='<em></em>';
-  for(var d=1;d<=n;d++){
-    var key=y+'-'+pad(m+1)+'-'+pad(d),its=itemsFor(key);
-    var imp=its.filter(function(x){return x.kind==='i';})[0],oth=its.filter(function(x){return x.kind!=='i';})[0];
-    var cls='dy'+(key===tk()?' today':'')+(imp?' imp':'')+(oth?' has':'');
-    h+='<b class="'+cls+'"><span>'+d+'</span>'+((!compact&&(imp||oth))?'<i class="ti '+(imp?imp.icon:oth.icon)+'"></i>':'')+'</b>';
-  }
-  return h+'</div>';
-}
-
 /* ---------- Today ---------- */
 function streak(){
   var n=0;
@@ -273,7 +372,7 @@ function streak(){
 function viewToday(){
   var k=tk(),d=day(k),nw=new Date();
   var done=d.top3.filter(function(t){return t.done;}).length;
-  var h='<div class="head"><h1>'+(S.name?'Hi, '+esc(S.name):'Today')+'</h1><span class="date">'+nw.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+'</span></div>';
+  var h=seasonHero()+'<div class="head"><h1>'+(S.name?'Hi, '+esc(S.name):'Today')+'</h1><span class="date">'+nw.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+'</span></div>';
   if(nw.getMonth()===11&&nw.getDate()===31){
     h+='<div class="banner glass"><b>Happy New Year\'s Eve! Make your vision board for the new year.</b><button class="btn" data-act="goVision"><i class="ti ti-sparkles"></i>Create</button></div>';
   }
@@ -282,7 +381,7 @@ function viewToday(){
   var imps=S.important.filter(function(i){return +i.md.slice(0,2)===calM.m+1;}).sort(function(a,b){return a.md.localeCompare(b.md);});
   h+='<div class="card glass"><div class="mnav"><button class="x" data-act="calPrev"><i class="ti ti-chevron-left"></i></button><b>'+MONTHS[calM.m]+' '+calM.y+'</b><button class="x" data-act="calNext"><i class="ti ti-chevron-right"></i></button></div>'+monthGrid(calM.y,calM.m,false);
   if(imps.length){h+='<div class="legend">'+imps.map(function(i){return '<div><i class="ti '+(FRAMES[i.frame]||'ti-star')+'"></i>'+parseInt(i.md.slice(3),10)+' '+MONTHS[calM.m].slice(0,3)+' - '+esc(i.title)+'</div>';}).join('')+'</div>';}
-  h+='</div>';
+  h+=monthHolidays(calM.y,calM.m)+'</div>';
   /* top 3 */
   h+='<div class="card glass"><h3><i class="ti ti-target"></i>Top 3<span class="sub">'+done+'/3 done</span></h3><div class="list">';
   if(!d.top3.length)h+='<div class="empty">What are the 3 most important things today?</div>';
@@ -333,12 +432,12 @@ function viewWeek(){
   var mon=mondayOf(weekOff),sun=addDays(mon,6);
   var h='<div class="head"><h1>Week</h1><span class="date">'+mon.getDate()+' '+MONTHS[mon.getMonth()].slice(0,3)+' - '+sun.getDate()+' '+MONTHS[sun.getMonth()].slice(0,3)+'</span></div>';
   h+='<div class="row wrap" style="margin-bottom:14px"><button class="btn soft sm" data-act="weekPrev"><i class="ti ti-chevron-left"></i></button><button class="btn soft sm" data-act="weekNow">This week</button><button class="btn soft sm" data-act="weekNext"><i class="ti ti-chevron-right"></i></button><button class="btn sm" data-act="ics" style="margin-left:auto"><i class="ti ti-download"></i>Add to phone calendar</button></div>';
-  h+='<div class="week">';
+  h+=holidayControls()+'<div class="week">';
   for(var i=0;i<7;i++){
     var dt=addDays(mon,i),ds=ymd(dt),its=itemsFor(ds);
     h+='<div class="wd glass'+(ds===tk()?' today':'')+'"><h4><span>'+DOW[i]+'</span><span>'+dt.getDate()+'</span></h4>';
     if(!its.length)h+='<div class="empty">-</div>';
-    its.forEach(function(x){h+='<div class="it"><i class="ti '+x.icon+'"></i><span>'+esc(x.title)+(x.time?' <small>'+esc(x.time)+'</small>':'')+'</span>'+(x.kind==='e'?'<button class="x" style="margin-left:auto" data-act="evDel" data-id="'+x.id+'"><i class="ti ti-x"></i></button>':'')+'</div>';});
+    its.forEach(function(x){h+='<div class="it'+(x.kind==='h'?' holiday-item':'')+'"><i class="ti '+x.icon+'"></i><span>'+esc(x.title)+(x.time?' <small>'+esc(x.time)+'</small>':'')+'</span>'+(x.kind==='e'?'<button class="x" style="margin-left:auto" data-act="evDel" data-id="'+x.id+'"><i class="ti ti-x"></i></button>':'')+'</div>';});
     h+='</div>';
   }
   h+='</div><div class="grid" style="margin-top:16px">';
@@ -346,8 +445,8 @@ function viewWeek(){
   h+='<div class="list" style="margin-top:10px">';
   S.recur.forEach(function(r){h+='<div><i class="ti '+(ICONS[r.icon]||'ti-star')+'" style="color:var(--red);font-size:20px"></i><span class="t">'+esc(r.title)+' <small>'+r.days.map(function(x){return DOW[x];}).join(', ')+(r.time?' '+esc(r.time):'')+'</small></span><button class="x" data-act="recDel" data-id="'+r.id+'"><i class="ti ti-x"></i></button></div>';});
   h+='</div></div>';
-  h+='<div class="card glass"><h3><i class="ti ti-calendar-plus"></i>One-time event</h3><div class="form"><input type="date" id="eDate" value="'+tk()+'"><input id="eTitle" placeholder="Event title" maxlength="60"><div class="row">'+iconSelect('eIcon')+'<input type="time" id="eTime" style="flex:1"></div><button class="btn" data-act="evAdd"><i class="ti ti-plus"></i>Add</button></div></div>';
-  h+='<div class="card glass"><h3><i class="ti ti-info-circle"></i>Phone calendar</h3><p style="font-size:14px;color:var(--soil)">The button above downloads a calendar file. Open it on your phone and your repeating items, events and important days are added to your calendar. It is one-way: later changes here need a new export.</p></div></div>';
+  h+='<div class="card glass"><h3><i class="ti ti-calendar-plus"></i>One-time event</h3><div class="form"><input type="date" id="eDate" value="'+(eventDate||tk())+'"><input id="eTitle" placeholder="Event title" maxlength="60"><div class="row">'+iconSelect('eIcon')+'<input type="time" id="eTime" style="flex:1"></div><button class="btn" data-act="evAdd"><i class="ti ti-plus"></i>Add</button></div></div>';
+  h+='<div class="card glass"><h3><i class="ti ti-info-circle"></i>Phone calendar</h3><p style="font-size:14px;color:var(--soil)">The button above downloads a calendar file. Open it on your phone and your repeating items, events, important days and enabled holidays for '+yearV+' are added to your calendar. It is one-way: later changes here need a new export.</p></div></div>';
   return h;
 }
 function icsDate(d){return d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate());}
@@ -374,6 +473,7 @@ function exportIcs(){
     var d=new Date(n.getFullYear(),+i.md.slice(0,2)-1,+i.md.slice(3));
     ev(['UID:i-'+i.id+'@planner','DTSTAMP:'+st,'SUMMARY:'+icsEsc(i.title),'DTSTART;VALUE=DATE:'+icsDate(d),'DTEND;VALUE=DATE:'+icsDate(addDays(d,1)),'RRULE:FREQ=YEARLY']);
   });
+  L=L.concat(CAL.icsLines(yearV,prefs(),st));
   L.push('END:VCALENDAR');
   download(new Blob([L.join('\r\n')],{type:'text/calendar'}),'my-planner.ics');
   toast('Calendar file downloaded. Open it to add to your calendar.');
@@ -388,13 +488,13 @@ function frameRadios(name){
   return '<div class="frames">'+Object.keys(FRAMES).map(function(f,i){return '<label><input type="radio" name="'+name+'" value="'+f+'"'+(i===0?' checked':'')+'><span><i class="ti '+FRAMES[f]+'"></i></span></label>';}).join('')+'</div>';
 }
 function viewYear(){
-  var h='<div class="head"><h1>'+yearV+'</h1><span class="row"><button class="btn soft sm" data-act="yearPrev"><i class="ti ti-chevron-left"></i></button><button class="btn soft sm" data-act="yearNext"><i class="ti ti-chevron-right"></i></button></span></div><div class="year">';
-  for(var m=0;m<12;m++)h+='<div class="m glass"><h4>'+MONTHS[m]+'</h4>'+monthGrid(yearV,m,true)+'</div>';
+  var h=seasonHero()+'<div class="head"><h1>'+yearV+'</h1><span class="row"><button class="btn soft sm" data-act="yearPrev"><i class="ti ti-chevron-left"></i></button><button class="btn soft sm" data-act="yearNext"><i class="ti ti-chevron-right"></i></button></span></div>'+holidayControls()+'<div class="year">';
+  for(var m=0;m<12;m++)h+='<div class="m glass" data-season="'+CAL.seasonForMonth(m)+'"><h4>'+MONTHS[m]+iconShape(m<2||m===11?'spark':m<5?'flower':m<8?'ring':'arch','month-season-icon')+'</h4>'+monthGrid(yearV,m,true)+monthHolidays(yearV,m)+'</div>';
   h+='</div><div class="grid" style="margin-top:16px"><div class="card glass"><h3><i class="ti ti-heart"></i>Add an important day</h3><div class="form"><input type="date" id="iDate" value="'+tk()+'"><input id="iTitle" placeholder="For example: Mom\'s birthday" maxlength="60">'+frameRadios('iFrame')+'<button class="btn" data-act="impAdd"><i class="ti ti-plus"></i>Add</button></div></div>';
   h+='<div class="card glass"><h3><i class="ti ti-list"></i>Important days</h3><div class="list">';
   if(!S.important.length)h+='<div class="empty">Nothing here yet.</div>';
   S.important.slice().sort(function(a,b){return a.md.localeCompare(b.md);}).forEach(function(i){h+='<div><i class="ti '+(FRAMES[i.frame]||'ti-star')+'" style="color:var(--red);font-size:20px"></i><span class="t">'+parseInt(i.md.slice(3),10)+' '+MONTHS[+i.md.slice(0,2)-1]+' - '+esc(i.title)+'</span><button class="x" data-act="impDel" data-id="'+i.id+'"><i class="ti ti-x"></i></button></div>';});
-  return h+'</div></div></div>';
+  return h+'</div></div></div>'+holidayDirectory(yearV);
 }
 
 /* ---------- Habits / Notes ---------- */
@@ -410,7 +510,7 @@ function viewHabits(){
   return h+'</div><div class="row" style="margin-top:12px"><input id="habitInput" data-enter="habitAdd" placeholder="New habit" maxlength="60"><button class="btn" id="habitAdd" data-act="habitAdd"><i class="ti ti-plus"></i>Add</button></div></div>';
 }
 function viewNotes(){
-  var h='<div class="head"><h1>Notes</h1></div><div class="grid"><div class="card glass"><h3><i class="ti ti-pencil"></i>New note</h3><div class="form"><textarea id="noteText" placeholder="Write anything..." maxlength="2000"></textarea><button class="btn" data-act="noteAdd"><i class="ti ti-device-floppy"></i>Save note</button></div></div><div class="span2" style="grid-column:auto/span 2">';
+  var h='<div class="head"><h1>Notes</h1></div><div class="grid"><div class="card glass"><h3><i class="ti ti-pencil"></i>New note</h3><div class="form"><textarea id="noteText" placeholder="Write anything..." maxlength="2000"></textarea><button class="btn" data-act="noteAdd"><i class="ti ti-device-floppy"></i>Save note</button></div></div><div class="span2" style="grid-column:1/-1">';
   if(!S.notes.length)h+='<div class="empty">No notes yet.</div>';
   S.notes.slice().reverse().forEach(function(n){h+='<div class="note">'+esc(n.text)+'<small>'+esc(n.date)+' <button class="x" data-act="noteDel" data-id="'+n.id+'"><i class="ti ti-trash"></i></button></small></div>';});
   return h+'</div></div>';
@@ -502,9 +602,11 @@ function checked(name){var e=document.querySelector('input[name="'+name+'"]:chec
 /* ---------- render ---------- */
 var views={today:viewToday,week:viewWeek,year:viewYear,habits:viewHabits,notes:viewNotes,vision:viewVision};
 function render(){
+  applyAppearance();
   var a=document.activeElement,id=a&&a.id;
   Object.keys(views).forEach(function(n){var s=$('#screen-'+n);if(n===cur)s.innerHTML=views[n]();else s.innerHTML='';s.classList.toggle('active',n===cur);});
   document.querySelectorAll('#nav button').forEach(function(b){b.classList.toggle('active',b.dataset.screen===cur);});
+  document.querySelectorAll('button[data-act]').forEach(function(b){if(!b.getAttribute('aria-label')&&!b.textContent.trim()){var labels={calPrev:'Previous month',calNext:'Next month',weekPrev:'Previous week',weekNext:'Next week',yearPrev:'Previous year',yearNext:'Next year',ideaAdd:'Add idea',habitAdd:'Add habit',topDel:'Delete task',ideaDel:'Delete idea',recDel:'Delete routine',evDel:'Delete event',impDel:'Delete important day',habitDel:'Delete habit',noteDel:'Delete note'};b.setAttribute('aria-label',labels[b.dataset.act]||b.dataset.act);}});
   renderOnb();
   if(cur==='vision'){var vc=$('#visColor');if(vc)vc.value=visColor;}
   if(id){var e=document.getElementById(id);if(e&&e.tagName!=='SELECT'&&e.type!=='file'){e.focus();}}
@@ -523,6 +625,10 @@ function tick(){
 
 /* ---------- actions ---------- */
 var A={
+  quietToggle:function(){appearance().quiet=!appearance().quiet;save();render();},
+  calDay:function(b){openDay(b.dataset.date);},
+  closeDay:closeDay,
+  planDate:function(){var ds=selectedDay;closeDay();eventDate=ds;var d=parse(ds),mon=addDays(d,-dowIdx(d)),now=mondayOf(0);weekOff=Math.round((Date.UTC(mon.getFullYear(),mon.getMonth(),mon.getDate())-Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()))/604800000);go('week');var el=$('#eTitle');if(el)el.focus();},
   goVision:function(){go('vision');},
   calPrev:function(){calM.m--;if(calM.m<0){calM.m=11;calM.y--;}render();},
   calNext:function(){calM.m++;if(calM.m>11){calM.m=0;calM.y++;}render();},
@@ -599,6 +705,8 @@ document.addEventListener('click',function(e){
   if(b&&A[b.dataset.act])A[b.dataset.act](b);
 });
 document.addEventListener('change',function(e){
+  if(e.target.id==='seasonSelect'){appearance().season=e.target.value;save();render();return;}
+  if(e.target.dataset.holidayPref){prefs()[e.target.dataset.holidayPref]=e.target.checked;save();render();return;}
   var t=e.target,d;
   if(t.dataset.in==='plan'){d=day(tk());d.plan[t.dataset.h]=t.value;save();}
   else if(t.dataset.in==='sleep'){day(tk()).sleep=t.value;save();}
@@ -631,7 +739,7 @@ document.addEventListener('pointercancel',endDrag);
 
 save();
 render();
-window.__planner={S:function(){return S;},A:A,render:render,go:go};
+window.__planner={S:function(){return S;},A:A,render:render,go:go,holidays:CAL,itemsFor:itemsFor};
 })();
 </script>
 </body>
